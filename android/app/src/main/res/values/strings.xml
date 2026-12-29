@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Evenly</string>
-    <string name="title_activity_main">Evenly</string>
-    <string name="package_name">np.com.aayush.evenly</string>
-    <string name="custom_url_scheme">np.com.aayush.evenly</string>
+    <string name="app_name">Badfad</string>
+    <string name="title_activity_main">Badfad</string>
+    <string name="package_name">np.com.aayush.Badfad</string>
+    <string name="custom_url_scheme">np.com.aayush.Badfad</string>
 </resources>
